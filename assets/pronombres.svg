@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-label="Pronombres en diálogo">
+  <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b65b1"/><stop offset="1" stop-color="#18a3c8"/></linearGradient></defs>
+  <rect width="640" height="460" rx="42" fill="#eff8ff"/>
+  <circle cx="150" cy="145" r="58" fill="#fbbf24"/>
+  <circle cx="468" cy="150" r="58" fill="#f43f5e"/>
+  <path d="M92 304c20-80 96-80 116 0" fill="none" stroke="#0b65b1" stroke-width="28" stroke-linecap="round"/>
+  <path d="M410 310c20-80 96-80 116 0" fill="none" stroke="#0b65b1" stroke-width="28" stroke-linecap="round"/>
+  <path d="M238 78h150c28 0 50 22 50 50v62c0 28-22 50-50 50h-56l-54 48 12-48h-52c-28 0-50-22-50-50v-62c0-28 22-50 50-50z" fill="url(#a)"/>
+  <text x="313" y="137" text-anchor="middle" font-family="Segoe UI, Arial" font-size="34" font-weight="900" fill="#fff">Yo</text>
+  <text x="313" y="183" text-anchor="middle" font-family="Segoe UI, Arial" font-size="28" font-weight="700" fill="#fff">tú · él · nosotros</text>
+  <rect x="98" y="340" width="450" height="56" rx="28" fill="#fff" stroke="#b7dff7" stroke-width="4"/>
+  <text x="323" y="377" text-anchor="middle" font-family="Segoe UI, Arial" font-size="24" font-weight="800" fill="#053a67">Sustituyen al nombre o sustantivo</text>
+</svg>
